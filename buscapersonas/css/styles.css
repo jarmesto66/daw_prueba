@@ -1,0 +1,90 @@
+:root {
+  color-scheme: light;
+  --fondo: #f1f3f6;
+  --panel: #fff;
+  --texto: #1b1f2a;
+  --borde: #c9ced8;
+  --acento: #13806d;
+  --error: #b3261e;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --fondo: #14171f;
+    --panel: #1f2430;
+    --texto: #eef0f4;
+    --borde: #3a4152;
+    --error: #ff9a92;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+}
+header {
+  background: #1b1f2a;
+  color: #f5d90a;
+  padding: 0 1rem;
+}
+header h1 {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1rem 0;
+}
+main {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: end;
+}
+label {
+  display: grid;
+  gap: 0.25rem;
+}
+input,
+select,
+button {
+  font: inherit;
+  padding: 0.45rem 0.7rem;
+}
+button {
+  background: var(--acento);
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.error {
+  color: var(--error);
+  font-weight: 600;
+}
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 1rem;
+}
+.tarjeta {
+  background: var(--panel);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  padding: 1rem;
+  overflow-wrap: anywhere;
+}
+.tarjeta img {
+  width: 5rem;
+  border-radius: 50%;
+}

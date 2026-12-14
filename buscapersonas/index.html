@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Buscador de personas</title>
+  <link rel="stylesheet" href="./css/styles.css">
+  <script src="./js/app.js" defer></script>
+</head>
+<body>
+  <header><h1>Buscador de personas</h1></header>
+  <main>
+    <form id="filtros">
+      <label>Cantidad
+        <input id="cantidad" type="number" min="1" max="12" step="1" value="6" required>
+      </label>
+      <label>Sexo
+        <select id="sexo">
+          <option value="">Todos</option>
+          <option value="male">Hombre</option>
+          <option value="female">Mujer</option>
+        </select>
+      </label>
+      <label>Nacionalidad
+        <select id="nacionalidad">
+          <option value="es">España</option>
+          <option value="fr">Francia</option>
+          <option value="gb">Reino Unido</option>
+          <option value="us">Estados Unidos</option>
+          <option value="de">Alemania</option>
+        </select>
+      </label>
+      <button id="btnBuscar">Buscar contactos</button>
+    </form>
+
+    <p id="estado" role="status"></p>
+    <section id="resultados" class="rejilla" aria-label="Resultados"></section>
+
+    <section>
+      <h2>Mi agenda</h2>
+      <p id="agendaVacia">Todavía no has guardado a nadie.</p>
+      <ul id="agenda"></ul>
+    </section>
+  </main>
+</body>
+</html>
